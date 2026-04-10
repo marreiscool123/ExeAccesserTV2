@@ -348,4 +348,18 @@ You're now ready to use ExeAccesserTV2 - the ultimate code executor for Windows!
 
 Remember: With great power comes great responsibility. Use wisely!
 
-Built with ❤️ using pure Windows API. Later we will show the code file for you to know that it is NOT a virus.
+Built with ❤️ using pure Windows API. Later we will show the code file for you to know that it is NOT a virus. And our respond to is it a virus? SO the antivirus Total virus very powerful says this:
+Arctic Wolf
+Unsafe
+Bkav Pro
+W64.AIDetectMalware
+CrowdStrike Falcon
+Win/malicious_confidence_90% (D)
+Elastic
+Malicious (high Confidence)
+Microsoft
+Trojan:Win32/Wacatac.B!ml
+Symantec
+ML.Attribute.HighConfidence
+Trapmine
+Malicious.moderate.ml.score but all thoose are false posives u might know that but that trojan might scare u but that trojan ussaly triggers when somthing injects and the whole point of this program is injecting into programs to edit the memmory and as we can call it a type of cheat engine. Hope this helps u.
